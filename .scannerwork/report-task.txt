@@ -1,0 +1,6 @@
+projectKey=Jawlah.
+serverUrl=http://localhost:9000
+serverVersion=26.11.0.134175
+dashboardUrl=http://localhost:9000/dashboard?id=Jawlah.
+ceTaskId=20229e7c-8ab9-4b02-a98d-3833270d6aed
+ceTaskUrl=http://localhost:9000/api/ce/task?id=20229e7c-8ab9-4b02-a98d-3833270d6aed
